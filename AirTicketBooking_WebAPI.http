@@ -1,0 +1,6 @@
+@AirTicketBooking_WebAPI_HostAddress = http://localhost:5034
+
+GET {{AirTicketBooking_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
